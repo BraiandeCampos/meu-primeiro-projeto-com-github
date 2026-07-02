@@ -1,0 +1,131 @@
+* {
+    font-family: "Montserrat", sans-serif;/*fonte*/
+    padding: 0;/*preenchimento*/
+    margin: 0;/*margem*/
+    box-sizing: border-box;/*tamanho da caixa*/
+}
+
+header{
+    margin: 44px 0 144px 76px;/*margem*/
+}
+
+.link-header{
+    font-weight: 600;/*peso da fonte*/
+    font-size: 24px;/*tamanho da fonte*/
+    line-height: 29px;/*altura da linha*/
+    color: #989d9c;/*cor do texto*/ 
+    cursor: pointer;/*cursor de ponteiro*/
+    margin-right: 43px;/*margem direita*/
+}
+
+.button-header{
+    background: #665ae1;/*cor do texto*/
+    border-radius: 20.5px;/*borda arredondada*/
+    width: 130px;/*largura*/
+    height: 41px;/*altura*/
+    border: none;/*sem borda*/
+    font-weight: 600;/*peso da fonte*/
+    font-size: 24px;/*tamanho da fonte*/
+    line-height: 29px;/*altura da linha*/
+    color: #ffffff;/*cor do texto*/
+    cursor: pointer;/*cursor de ponteiro*/
+}
+
+.img-logo {
+    width:568px;/*tamanho da imagem*/
+    height: auto;/*altura automática*/
+    margin-left: 125px;/*margem esquerda*/
+    display: inline-block;/*exibição em linha*/
+}
+
+section {
+    display: inline-block;/*exibição em linha*/
+    margin-left: 86px;/*margem esquerda*/
+}
+
+h1 {
+    font-weight: 900;/*peso da fonte*/
+    font-size: 100px;/*tamanho da fonte*/
+    line-height: 122px;/*altura da linha*/
+    color: #515151;/*cor do texto*/
+}
+
+h2 {
+    font-weight: 500;/*peso da fonte*/
+    font-size: 58px;/*tamanho da fonte*/
+    line-height: 71px;/*altura da linha*/
+    color: #989d9c;/*cor do texto*/
+}
+
+p{
+    font-weight: 400;/*peso da fonte*/
+    font-size: 24px;/*tamanho da fonte*/
+    line-height: 29px;/*altura da linha*/
+    color: #989d9c;/*cor do texto*/
+    width: 515px;/*largura*/
+    margin-top: 32px;/*margem superior*/
+    margin-bottom: 65px;/*margem inferior*/
+}
+
+.button-explore {
+   background: #adff00;/*cor do texto*/
+   border-radius: 30px;/*borda arredondada*/
+    width: 239px;/*largura*/
+    height: 64px;/*altura*/
+    border: none;/*sem borda*/
+    cursor: pointer;/*cursor de ponteiro*/
+    filter: drop-shadow(0px 4px 4px rgba(0, 0, 0, 0.25));/*sombra*/
+    font-weight: 700;/*peso da fonte*/
+    font-size: 28px;/*tamanho da fonte*/
+    line-height: 34px;/*altura da linha*/
+    color: #000000;/*cor do texto*/
+}
+
+@media screen and (max-width: 900px) {
+    .link-header {
+        display: none;/*oculta o link do cabeçalho*/
+    }
+   
+    p {
+        display: none; /* oculta o parágrafo em telas menores */
+    }
+    .button-header {
+        display: none; /* oculta o botão do cabeçalho em telas menores */
+    }
+
+    .img-logo {
+        width: 90%; /* reduz o tamanho da imagem do logo em telas menores */
+        margin-left: 25px; /* ajusta a margem esquerda da imagem do logo em telas menores */
+        position: relative;
+
+    }
+
+    section {
+       margin: 0;
+        padding: 0;
+        position: static;
+        display: block;
+    }
+
+    h1 {
+        font-size: 50px;
+        line-height: 100%;
+        text-align: center;
+        margin: 24px 64px 7px 64px;
+        width: auto;
+
+    }
+
+    h2 {
+        font-size: 30px; 
+        line-height: 100%;
+        text-align: center;
+        margin: 0 79px 17px 79px;
+        width: auto;
+    }
+
+    .button-explore {
+        display: block; /* exibe o botão como bloco */
+        margin: 0 auto; /* centraliza o botão horizontalmente */
+    }
+}
