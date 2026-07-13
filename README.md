@@ -1,46 +1,54 @@
-<h1 align="center">🌐 We Care</h1>
+
+<h1 align="center">🐶 We Care</h1>
 
 <p align="center">
-  Projeto desenvolvido durante uma aula do <strong>DevClub</strong>, com o objetivo de praticar
-  <strong>HTML5</strong> e <strong>CSS3</strong>, aplicando conceitos de responsividade.
+  Projeto desenvolvido durante uma aula do <strong>DevClub</strong>, com foco em
+  <strong>HTML5</strong>, <strong>CSS3</strong> e criação de layouts responsivos para diferentes dispositivos.
 </p>
 
 <h2 align="center">🚀 Tecnologias</h2>
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=html,css" />
+  <img src="https://skillicons.dev/icons?i=html,css,vscode,git,github" />
 </p>
 
-<h2 align="center">📸 Preview</h2>
+<h2 align="center">🖥️ Preview</h2>
 
 <p align="center">
   <strong>Desktop</strong><br><br>
-  <img src="https://github.com/BraiandeCampos/We-care-site-responsivo/blob/master/img/Captura%20de%20tela%202026-07-13%20195836.png?raw=true" width="850">
+  <img src="https://github.com/BraiandeCampos/We-care-site-responsivo/blob/master/img/Captura%20de%20tela%202026-07-13%20195836.png?raw=true" alt="Versão Desktop" width="900">
 </p>
-
-<br>
 
 <p align="center">
   <strong>Mobile</strong><br><br>
-  <img src="https://github.com/BraiandeCampos/We-care-site-responsivo/blob/master/img/Captura%20de%20tela%202026-07-13%20195849.png?raw=true" width="250">
+  <img src="https://github.com/BraiandeCampos/We-care-site-responsivo/blob/master/img/Captura%20de%20tela%202026-07-13%20195849.png?raw=true" alt="Versão Mobile" width="260">
 </p>
 
 <h2 align="center">✨ O que foi praticado</h2>
 
 <p align="center">
-✔️ HTML5 Semântico<br>
-✔️ CSS<br>
-✔️ Responsividade<br>
+  ✔️ Estruturação com HTML5<br>
+  ✔️ Estilização com CSS3<br>
+  ✔️ Layout Responsivo<br>
+  ✔️ Media Queries<br>
+  ✔️ Organização de arquivos
+</p>
+
+<h2 align="center">🎯 Objetivo</h2>
+
+<p align="center">
+  Desenvolver uma landing page moderna e responsiva, proporcionando uma boa experiência de navegação em computadores, tablets e smartphones.
 </p>
 
 <h2 align="center">📚 Créditos</h2>
 
 <p align="center">
-Este projeto foi desenvolvido durante uma aula do <strong>DevClub</strong> como parte dos meus estudos em desenvolvimento web.
+  Projeto desenvolvido durante uma aula do <strong>DevClub</strong> como parte dos meus estudos em Desenvolvimento Web.
 </p>
 
 <h2 align="center">👨‍💻 Autor</h2>
 
 <p align="center">
-Desenvolvido por <strong>Braian Campos</strong>.
+  Desenvolvido por <strong>Braian Campos</strong>.
 </p>
+
